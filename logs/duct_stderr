@@ -1,0 +1,46 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:22:25,491 [    INFO] Validating 17 files
+2026-12-15 02:22:25,710 [ WARNING] No BIDS reference root provided.
+2026-12-15 02:22:25,710 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-15 02:22:25,747 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-15 02:22:25,747 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-15 02:22:26,455 [    INFO] [1/17] participants.tsv: 1 issue
+2026-12-15 02:22:26,502 [    INFO] [2/17] dataset_description.json: 17 issues
+2026-12-15 02:22:26,551 [    INFO] [3/17] samples.tsv: OK
+2026-12-15 02:22:26,600 [    INFO] [4/17] derivatives/dwi/sub-MR243/sub-MR243_sample-brain_acq-MulShell.bvals: OK
+2026-12-15 02:22:26,647 [    INFO] [5/17] derivatives/dwi/sub-MR243/sub-MR243_sample-brain_acq-DSI_desc-DWImasked.nii.gz: OK
+2026-12-15 02:22:26,696 [    INFO] [6/17] derivatives/dwi/sub-MR243/sub-MR243_sample-brain_acq-MulShell_desc-DWImasked.nii.gz: OK
+2026-12-15 02:22:26,746 [    INFO] [7/17] derivatives/dwi/sub-MR243/sub-MR243_sample-brain_acq-DSI.bvals: OK
+2026-12-15 02:22:26,793 [    INFO] [8/17] derivatives/dwi/sub-MR243/sub-MR243_sample-brain_acq-MulShell.bvecs: OK
+2026-12-15 02:22:26,842 [    INFO] [9/17] derivatives/dwi/sub-MR243/sub-MR243_sample-brain_acq-DSI.bvecs: OK
+2026-12-15 02:22:26,890 [    INFO] [10/17] derivatives/dwi/sub-MR256/sub-MR256_sample-brain_acq-MulShell.bvecs: OK
+2026-12-15 02:22:26,934 [    INFO] [11/17] derivatives/dwi/sub-MR256/sub-MR256_sample-brain_acq-DSI.bvecs: OK
+2026-12-15 02:22:26,982 [    INFO] [12/17] derivatives/dwi/sub-MR256/sub-MR256_sample-brain_acq-MulShell_desc-DWImasked.nii.gz: OK
+2026-12-15 02:22:27,029 [    INFO] [13/17] derivatives/dwi/sub-MR256/sub-MR256_sample-brain_acq-DSI_desc-DWImasked.nii.gz: OK
+2026-12-15 02:22:27,076 [    INFO] [14/17] derivatives/dwi/sub-MR256/sub-MR256_sample-brain_acq-MulShell.bvals: OK
+2026-12-15 02:22:27,122 [    INFO] [15/17] derivatives/dwi/sub-MR256/sub-MR256_sample-brain_acq-DSI.bvals: OK
+2026-12-15 02:22:27,170 [    INFO] [16/17] derivatives/micr/sub-MR243/sub-MR243_sample-brain_stain-FS_space-dwi_desc-injection.nii.gz: OK
+2026-12-15 02:22:27,218 [    INFO] [17/17] derivatives/micr/sub-MR256/sub-MR256_sample-brain_stain-LY_space-dwi_desc-injection.nii.gz: OK
+2026-12-15 02:22:27,219 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 34
+By severity:
+  ERROR: 6
+  HINT: 11
+  INFO: 17
+By validator:
+  dandi: 18
+  bids-validator-deno: 16
+By standard:
+  DANDI-LAYOUT: 18
+  BIDS: 16
+2026-12-15 02:22:27,220 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.22.23Z-4026.log
+2026-12-15 02:22:27,864 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.22.27Z-4977.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
